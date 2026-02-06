@@ -1,0 +1,123 @@
+/* h1{
+    color: aliceblue;
+    border: 8px black solid;
+    width: 400px;
+    text-align: center;
+
+}
+.sameline{
+    color: gold;
+    display: inline;
+}
+
+
+
+
+body{
+    background-color:black;
+    background-image: url(bag-img.jpg);
+    background-size: cover;
+} */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background-color: #4a6cf7;
+    color: white;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 60px;
+    background: #f4f6f8;
+}
+
+.hero-text {
+    max-width: 450px;
+}
+
+.hero-text h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.btn {
+    text-decoration: none;
+    background-color: #4a6cf7;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+}
+
+.hero-image img {
+    width: 300px;
+}
+
+/* Features */
+.features {
+    padding: 50px;
+    text-align: center;
+}
+
+.features h2 {
+    margin-bottom: 30px;
+}
+
+.feature-box {
+    display: flex;
+    justify-content: space-around;
+}
+
+.feature {
+    background: #ffffff;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    background: #4a6cf7;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+
+

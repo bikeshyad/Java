@@ -1,0 +1,163 @@
+       
+       /* css level 1
+    
+
+     color and background color property 
+ 
+     h1{
+    color:red;
+    background-color: yellow;
+}
+
+body{
+    background-color: lightsalmon; 
+    background-color: rgb(50,50,50); 
+     background-color: #0000ff;
+}
+
+i{
+    color: white;
+}
+button{
+    color: blue;
+    background-color: lightgreen;
+}  
+
+      selector
+
+*{
+    color: red;
+    background-color: yellow;
+}
+
+h1{
+    color: blue;
+}
+
+#headingOne{
+    color: gray;
+    background-color: lightblue;
+}
+
+#headingTwo{
+    color:coral;
+    background-color: lightgreen;
+}
+
+.myclass{
+    color:yellowgreen;
+    background-color: black;
+}
+
+    text align and text decoration property
+
+p{
+    text-align: right;
+}   
+
+h1{
+    text-align: center;
+    text-decoration: pink underline;
+} 
+      
+    font weight property
+
+#h1{
+font-weight:normal;
+}
+
+#h2{
+font-weight:bold;
+}
+
+#h3{
+font-weight:bolder;
+}
+
+#h4{
+font-weight:normal;
+}
+
+#one{
+    font-family: arial;
+}
+
+#two{
+    font-family:'Segoe UI';
+}
+  
+    font size property in pixel and line-height and text-transform
+
+#one{
+    font-size:25px;
+    line-height: 20px;
+    text-transform: none;
+}
+
+#three{
+    font-size:10px;
+} */
+
+
+        /* css level 2 */
+
+/* div{
+    height: 100px;
+    background-color: pink;
+    width:100px;
+    /* border-width: 5px;
+    border-style:solid;
+    border-color:blue; */
+    /* border: 5px blue solid;
+    text-align: center;
+    border-radius: 20%; */
+/* }
+
+h1{
+    width: 300px;
+    height: 100px;
+    background-color: lightblue;
+    border-width: 5px;
+    border-style: dashed;
+    border-color: red;
+    text-align: center;
+    border-radius: 20px;
+}  */
+
+/* div{
+    height: 100px;
+    width: 100px;
+    background-color: pink;
+    border-width: 2px;
+    border-style: solid;
+    border-color: red;
+    /* border-radius: 25%; */
+    /* text-align: center; */
+    /* padding-left:25px;
+    padding-right:25px;
+    margin-top:50px;
+}  */
+
+/* div{
+    background-color: pink;
+    display:inline;
+}
+
+button{
+    display:block;
+} */
+
+div{
+    height: 100px;
+    width: 100px;
+    margin: 25px;
+    padding: 25px; 
+    display: inline-block;
+    background-color: rgba(255,0,0,0.5);
+}
+
+/* #two{
+    /* display:none; */
+    /* visibility: hidden;
+}  */
+

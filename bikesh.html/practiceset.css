@@ -1,0 +1,212 @@
+   /* practice set 1
+
+div{
+    background-color: blue;
+}
+
+ .heading{
+    color:red;
+} 
+
+h1,h2,h3{
+    color:red;
+}
+
+button{
+    background-color: green;
+} 
+
+
+      practice set 2  
+    
+*{
+    font-family:'Times New Roman';
+}    
+
+h1{
+    text-align: center;
+    text-decoration: underline;
+    text-transform: capitalize;
+}  
+
+#outer{
+    font-size: 25px;
+}
+
+#inner{
+    font-size: 10px;
+} */
+
+
+        /* practice set 3  */
+
+/* div{
+   height: 100px;
+   width: 100px;
+   background-color: green;
+   border-radius: 50%;
+    }  */
+
+   
+/* *{
+    margin: 0;
+    padding: 0;
+    color: white;
+} */
+
+/* div{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border-radius: 50px;
+} */
+
+/* #navbar{
+    height: 60px;
+    background-color: #0f1111;
+}
+
+button{
+    background-color: orange;
+}
+
+#logo{
+    color: orange;
+}
+
+a{
+    margin-right: 200px;
+}   */
+
+
+
+       /* practice set 4  */
+
+
+/* .contentbox{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: inline-block;
+}   
+
+#content{
+    height: 400px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    color: white;
+} 
+
+#navbar{
+    height: 60px;
+    background-color: #0f1111;
+}
+
+button{
+    background-color: orange;
+}
+
+#logo{
+    color: orange;
+}
+
+a{
+    margin-right: 200px;
+}   
+
+footer{
+    color: white;
+    background-color:#0f1111;
+    text-align: center;
+} */
+
+
+/* div{
+    height: 100px;
+    width: 100px;
+    background-image: url("fortuner-photo.jpg");
+    background-size: cover;
+    border-radius: 25%;
+    text-align: center;
+    color: white;
+    position: fixed;
+    right: 0px;
+    top: 50px;
+} */
+
+
+/* .navbar{
+    background-color: pink;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+a{
+    text-decoration: none;
+    color: red;
+}
+
+li{
+    list-style-type: none;
+    background-color: white;
+    display: inline;
+}
+
+.outer{
+    height: 400px;
+    width: 400px;
+    background-color: cornflowerblue;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner{
+    height: 200px;
+    width: 200px;
+    background-color: darkorchid;
+    border: 2px solid red;
+} */
+
+/* div{
+    height: 100px;
+    width: 100px;
+    background-color: chocolate;
+    border: 2px solid black;
+}
+
+@media (max-width: 300px){
+    div{
+        background-color: green;
+    }
+}
+
+@media (min-width: 300px) and (max-width: 400px){
+    div{
+        background-color: pink;
+    }
+}
+
+@media (min-width: 400px) and (max-width: 600px){
+    div{
+        background-color: red;
+    }
+}
+
+@media (min-width: 600px){
+    div{
+        background-color: blue;
+    }
+} */
+
+.loader{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border-left: 50%;
+}
+

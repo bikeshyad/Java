@@ -1,0 +1,40 @@
+/* h1 {
+    color: blue;
+    text-decoration: line-through;
+    background-color: yellow;
+}
+
+body {
+    background-color: lightgrey;
+}
+
+button {
+    background-color: green;
+} */
+
+/* .box {
+    height: 100px;
+    width: 100px;
+    border: solid;
+    margin: 5px;
+    text-align: center;
+    background-color: aqua;
+     display: inline-block; 
+}  */
+
+/* #box {
+    height: 250px;
+    width: 100px;
+    background-color: dodgerblue;
+    columns: white;
+    border: 1px solid black;
+} */
+
+div {
+   height: 100px; 
+   width: 100px;
+   background-color: aqua;
+   border: 1px solid black;
+   text-align: center;
+   margin: 5px;
+}
