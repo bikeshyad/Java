@@ -26,7 +26,7 @@ def balance():
     b = income - expense
   return b
 
-def main():
+def main() :
   
   while True:
     o = int(input("Enter operation: "))
